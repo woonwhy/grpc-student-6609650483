@@ -64,6 +64,13 @@ func (s *server) ListStudents(
 			Email: "bob@university.com",
 			Phone: "082-222-2222",
 		},
+                {
+                        Id:    103,
+                        Name:  "Pitiphat Jadnuang",
+                        Major: "Comsci",
+                        Email: "pitiphat@university.com",
+                        Phone: "082-222-2222", 
+                },
 	}
         return &pb.StudentListResponse{
 		Student: students,
